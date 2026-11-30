@@ -1,0 +1,18 @@
+
+.env
+.env.*
+!.env.example
+
+.venv/
+venv/
+.vscode/
+__pycache__/
+*.pyc
+
+career_coach_chroma_db/
+chroma_db/
+
+# Private documents
+data/
+
+.streamlit/secrets.toml
