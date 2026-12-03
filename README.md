@@ -6,7 +6,7 @@ It uses:
 
 - LangChain
 - Groq Chat model
-- HuggingFace Embeddings
+- HuggingFace Embeddings 
 - ChromaDB Vector Database 
 - Streamlit UI
 - Resume + Job Description analysis
